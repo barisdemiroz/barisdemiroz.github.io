@@ -12,6 +12,10 @@
             "title": "Be Willing to say, \"I Don't Know\"",
             "text": "Teach and model to your people that, when it's true, the best answer is \"I don't know, but I'll find out.\" They will appreciate your humility and like that you don't have unreasonable expectations of yourself or any of them. This vulnerability makes it easier for them to connect to you. Also, when you defer to your experts, it creates opportunities for other team members to shine."
         },
+        "Being Aware": {
+            "title": "Be Aware of Your Audience",
+            "text": "You get a thrill out of being the \"answer person.\" Nothing is more fun than sharing what you know with others, solving their problems left and right. This is great when others are receptive, but sometimes, especially in new relationships, you need to earn the right to advise. Be aware of your audience and how they are receiving your help. That way you will notice if you need to step back to build credibility before you dive in."
+        },
         "Being the Expert": {
             "title": "Be a Student of Your Industry",
             "text": "Be a student of your industry. Not so that you can lecture your colleagues, but rather so that you can discover knowledge sources -- blogs, aggregation sites, little-known experts -- that will give you a knowledge advantage in presentations and conversations."
@@ -32,13 +36,49 @@
             "title": "Seek out Work You Love",
             "text": "Take a look around your work. What parts of it do you love? What could you dig into, learn about, or explore all day long? What do you know more about than anyone else on the team? These are areas in which you can become the expert, the person your peers seek out for answers. Choose one and start sharing your knowledge as a way to serve the team."
         },
+        "Being the Expert VI": {
+            "title": "Share Your Expertise",
+            "text": "Get to know the details of your product or service inside and out. Share these details with your colleagues or customers. They may not always understand exactly what you are saying, but the more obvious your expertise is, the more confidence you will instill."
+        },
+        "Being the Expert VII": {
+            "title": "Break It Down",
+            "text": "You have a way of taking something complicated, breaking it down into its component parts, and explaining it clearly to others. Where is there an opportunity to do this in your work? Whether your audience is made up of colleagues, prospects, or clients, you will thrive when you take on this role. Seek it out and share what you know."
+        },
         "Black & White": {
             "title": "Build Credibility",
             "text": "The importance of building credibility is obvious to you, but holding onto that trust requires constant attention. Even one small failure can set you back in your relationships.  Maintain goodwill by making every effort to always deliver on your promises.  Do what you say you're going to do, and do it well."
         },
+        "Black & White I": {
+            "title": "Consider Alternate Rulebooks",
+            "text": "You have a strong sense of right and wrong. This is a great strength, but not everyone has the same standards as you. When you feel someone has wronged you or messed up, pause for a moment. Before you write someone off as foolish or unreliable, consider that others sometimes work by a different set of rules."
+        },
+        "Black & White II": {
+            "title": "Gather Multiple Perspectives",
+            "text": "The world looks black and white to you. You know the right thing to do from where you sit, but sometimes you don't have all the information, and sometimes life is more complicated than that. Be open to other people's perspectives. Sometimes you need to loosen your grip on what you think is right to be able to see the whole picture."
+        },
+        "Black & White III": {
+            "title": "Share Truths Gently",
+            "text": "You speak the truth. We can count on you to tell us what you think is right and to tell it like it is. But not everyone is ready for the naked truth -- sometimes it can feel like an attack or judgment. When you find yourself starting a new relationship or you are giving input in public settings, be considerate for the person receiving your message. Tell the truth, yes, but being gentle will go a long way."
+        },
+        "Bringing Order to the Team": {
+            "title": "Share Your Structures",
+            "text": "Not everyone has a head for designing processes. Is there a system or structure you created to make your own life and work easier? If it worked for you, chances are it can help someone else. Why not offer it up to the team as a resource?"
+        },
         "Building Trust": {
             "title": "Be a Mediator",
             "text": "Develop your skills as a mediator. You have a natural talent in this area, but to become an expert at it will take time, practice, and, more than likely, education. There are professional mediation qualifications you can acquire, skills that will help you know how to move others off the rock of their opinion and find a place of common ground. Armed with these skills, you will find yourself better able to navigate through even the most \"dug-in\" problems."
+        },
+        "Building Trust I": {
+            "title": "Seek out Opportunities to Mediate",
+            "text": "Seek out situations in which people need an objective mediator. Quite soon people will realize that you are a person who uses objective judgments, rather than your own personal goals or preferences, to determine right from wrong. The trusted advisor, the objective leader, the balanced analyst: these are valued roles that you are very well equipped to play."
+        },
+        "Building Trust II": {
+            "title": "Communicate Early",
+            "text": "Be transparent when things are not going as planned. If you have a problem with your solution, communicate the issue as early as you can and explain what you're doing to remedy it. Your candor in the face of a problem is one of your great sources of power. Use it."
+        },
+        "Building a Strengths-Based Team": {
+            "title": "Distribute Your Time Ideally",
+            "text": "Try to identify what would make up the perfect week for you in terms of time with clients, time with your team, and time doing your own workload. What's the best distribution of time for the way you work best? See if you can plan your weeks to get as close to that ideal as possible."
         },
         "Challenge Yourself": {
             "title": "Become Known",
@@ -48,13 +88,25 @@
             "title": "Use Your Negotiation Skills",
             "text": "Develop your natural skill as a negotiator. Gather all the relevant pricing information and then use this information to get the best prices possible for your resources, whether people or product, internal or external."
         },
+        "Chewy": {
+            "title": "Response Mindset",
+            "text": "It’s not what happens to you, but how you respond that’s matters. "
+        },
         "Clearing Obstacles": {
             "title": "Establish Precedents",
             "text": "Establish your precedents. When has this situation happened before? What were the outcomes? Who were the aggrieved parties? People will always look to you for a fair hearing, and your rationales will be better and clearer if you can point to previous experiences and situations."
         },
-        "Chewy": {
-            "title": "Response Mindset",
-            "text": "It’s not what happens to you, but how you respond that’s matters. "
+        "Coaching Your People": {
+            "title": "Don't Sandwich Criticism Between Praise",
+            "text": "When delivering criticism to your employees, never sandwich it between positives -- keep the conversations separate. Be objective, straightforward and practical, always asking, \"What will you do differently next time?\""
+        },
+        "Coming Through for the Team": {
+            "title": "Stand up for Others",
+            "text": "Seek out situations in which you can stand up for the rights of others. You are in your zone when you do this. No matter what your talents may be in other aspects of your work, when it comes to explaining what people truly deserve, you will instinctively find the words and the arguments to make their case persuasively. Try this: find a cause you care about and volunteer your time a few times each month."
+        },
+        "Coming Through for the Team I": {
+            "title": "Hold Back the Clutter",
+            "text": "Your detailed understanding of the problem and the power of your solution will come to nothing if the people you're sharing it with don't understand it. Avoid cluttered PowerPoint slides with too much detail. People will never be able to use these to share the power of your solution. Instead, highlight the most critical details, the ones that truly differentiate what you are doing."
         },
         "Defining Excellence": {
             "title": "Build Arguments around the Data",
@@ -68,6 +120,10 @@
             "title": "Get Your Hands Dirty",
             "text": "Help your people. If there are tight deadlines, help push the team over the finish line. If there are presentations to design, get in there with your team members and build the decks. You are at your best as a leader when you are working right alongside your people."
         },
+        "Defining Excellence IV": {
+            "title": "Define Excellence for Yourself",
+            "text": "You will naturally set high standards for yourself and others. Define what excellence actually looks like -- what standards are you going to meet, by when? Your specificity will spur others to do their part in making the project a success."
+        },
         "Equalizer Essentials": {
             "title": "Keep Being You",
             "text": "Your sense of responsibility makes you a rock star of reliability. We can count on you to get it done, and done right. Never underestimate the power of this strength. Your continued attention to solid follow-through will keep your reputation clean and invite greater and greater opportunity."
@@ -79,6 +135,18 @@
         "Equalizer Essentials III": {
             "title": "Showcase Your \"Fairness\"",
             "text": "You have an instinctive sense of \"fairness,\" even on those occasions when your sense of \"fairness\" leads you to conclude that you don't deserve something you've been given. This sort of objectivity, even when it leads to your disadvantage, is rare. There will be opportunities to showcase it. Seek them out."
+        },
+        "Equalizer Essentials IV": {
+            "title": "Speak Your Truth",
+            "text": "You are a truth-teller. So one of the first ways you'll make an impact is by calling out what you see as inappropriate, ineffective, or unethical behavior. The good news is that soon people will come to realize that you don't merely parrot the party line, and, over time, they will trust what they hear from you. The downside, of course, is that some people will not like what you have to say, and some will feel judged by you. So find a way to speak your truth without offending the person on the receiving end. Call out the behavior you disagree with, rather than the person."
+        },
+        "Equalizer Essentials V": {
+            "title": "Bring Peace to Your Space",
+            "text": "You crave order, and while you may be able to tolerate messes for a while, they will eventually catch up with you. Clearing your inbox or tidying your office space may seem low on the priority list, but taking time to bring order to your space and systems will pay off in the long run."
+        },
+        "Equalizer Essentials VI": {
+            "title": "Take a Stand",
+            "text": "Do you notice injustices that no one else seems aware of? Are there issues you care about that are not getting enough attention? Use your passion for \"doing what is right\" to bring visibility and create change in those areas that are important to you. Respectfully and clearly share what you see isn't working and propose your solutions."
         },
         "Getting Back in Balance": {
             "title": "Maintain Your Own Standards",
@@ -128,6 +196,14 @@
             "title": "Guide Only Where You're Qualified",
             "text": "Over time, your people will come to lean on you for input during times of uncertainty. During these times, intentionally offer yourself as a resource within your area of greatest expertise. However, take care not to guide decisions where you aren't qualified. There's nothing worse than an Advisor whose credibility is shot."
         },
+        "Influencing VI": {
+            "title": "Absorb It All",
+            "text": "When it comes to solving a problem, you have a special way of taking in the whole situation. You absorb every nuance, right down to the unique characteristics of the individuals involved, to give them a solution that suits their needs exactly. You rock that way."
+        },
+        "Influencing VII": {
+            "title": "Value Yourself Beyond Your Advice",
+            "text": "You feel strong, important, and valuable when you get to solve problems and provide advice. Ideally, you will have many opportunities to prove your worth -- but sometimes opportunities will be few and far between. In those times, it will serve you well to know that you are inherently valuable even when you are not sharing your gifts. Remember that."
+        },
         "Inspiring Others": {
             "title": "Become a Credentialed Expert",
             "text": "Become a credentialed expert yourself. Choose your discipline and then build your career around deepening your expertise in this discipline. Pursue all the professional and academic qualifications available within this discipline. Your long-term career success hinges on your credibility and, like it or not -- and, actually, you do like it -- these sorts of qualifications, publicly displayed, give you an extra boost of credibility."
@@ -139,6 +215,10 @@
         "Just the Facts": {
             "title": "Know When to Change Course",
             "text": "Acknowledge when it is time to change course on an idea or project. Your commitment to finishing what you started can sometimes blind you to negative realities."
+        },
+        "Offer Guidance": {
+            "title": "Limit Choices",
+            "text": "Limit the choices you give to others, as in: \"Either do this, or do that.\" This directness works for you -- and for them. It keeps things simple and prevents them from second-guessing themselves later."
         },
         "Painting the Picture": {
             "title": "Describe the Details",
@@ -164,6 +244,18 @@
             "title": "Explain How Things Work",
             "text": "Seize any chance you get to explain how things work -- with a customer, at a staff meeting, or a company gathering. You are at your most powerful and charismatic when breaking a process or situation down so that other people can see what is really going on."
         },
+        "Solving Problems V": {
+            "title": "Practice \"Kaizen\"",
+            "text": "Since you feel truly alive only when you are tackling a difficult challenge, you can find yourself becoming bored when things are ticking along nicely. You may wish you weren't this way -- \"Why can't I be happy with business as usual?\" -- but you are. Try this: to avoid boredom, either carve your role into one where you are being paid to react and respond to problems, or, failing that, embrace the concept of \"kaizen\" -- \"continuous improvement\" -- and focus on those parts of your world which are not yet as effective as they could be."
+        },
+        "Solving Problems VI": {
+            "title": "Watch out for Scope Creep",
+            "text": "Because you enjoy solving problems, you will often be challenged with \"scope creep\" -- you'll volunteer to solve more problems than you can handle. To avoid this, keep your eyes focused on the outcome, and do your best to steer clear of any problem that doesn't advance you toward it.  Failing this, you can always partner up with an Equalizer who can help you define the line beyond which you shouldn't go."
+        },
+        "Solving Problems VII": {
+            "title": "Share Your Wisdom",
+            "text": "What percentage of your day is spent providing information and solutions to others? You are at your best when you are neck deep in problems and sharing your wisdom, so give it some thought: what action can you take this week to increase that number by even 10 percent?"
+        },
         "Supporting Your People": {
             "title": "Avoid Solving Problems Uninvited",
             "text": "Your coworker tells you a story. Inside that story is a problem. Immediately, your mind goes to work solving it: you begin asking questions, digging deeper and deeper into what is really going on so you can come up with the answer and save the day.... But were you actually being asked to solve the problem? Are you sure that is why this person told you about it? Check in and get permission to ensure the gift of your advice is properly received."
@@ -179,6 +271,10 @@
         "Take Initiative": {
             "title": "Give Answers Quickly",
             "text": "You're incredibly proactive, so show others how you can get them answers quickly. When you sense their frustration with the standard reply, don't wait for them to ask to elevate the issue. Anticipate this request and go right to the top, right away. Make sure people see you do this."
+        },
+        "Trusting": {
+            "title": "Trust Your Instincts",
+            "text": "While seeking out knowledge is part of your quest to be the ultimate Advisor, never underestimate the innate wisdom that comes from following your instincts. When there is time and opportunity to gather information, do it. But when the moment calls for your best advice, trust your gut."
         }
     }
 }
